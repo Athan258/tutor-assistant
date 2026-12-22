@@ -1,0 +1,18 @@
+# 仅跟踪公开说明、发布包和技能的五个文件。
+/*
+!/.gitignore
+!/README.md
+!/tutor-assistant-v1.0.0.zip
+!/tutor-assistant/
+/tutor-assistant/*
+!/tutor-assistant/SKILL.md
+!/tutor-assistant/agents/
+!/tutor-assistant/references/
+!/tutor-assistant/scripts/
+/tutor-assistant/agents/*
+!/tutor-assistant/agents/openai.yaml
+/tutor-assistant/references/*
+!/tutor-assistant/references/lesson.md
+!/tutor-assistant/references/records.md
+/tutor-assistant/scripts/*
+!/tutor-assistant/scripts/check_lesson.py
