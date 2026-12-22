@@ -1,11 +1,14 @@
-# 仅跟踪公开说明、发布包和技能的五个文件。
+# 仅跟踪公开说明、许可证、指定版本的安装包和技能文件。
 /*
 !/.gitignore
 !/README.md
+!/LICENSE
 !/tutor-assistant-v1.0.0.zip
+!/tutor-assistant-v1.0.1.zip
 !/tutor-assistant/
 /tutor-assistant/*
 !/tutor-assistant/SKILL.md
+!/tutor-assistant/LICENSE
 !/tutor-assistant/agents/
 !/tutor-assistant/references/
 !/tutor-assistant/scripts/

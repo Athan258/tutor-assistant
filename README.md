@@ -2,7 +2,9 @@
 
 给中小学线上一对一家教老师用的中文 Codex Skill。可以从一批错题准备一节课，也可以只分析错因、记录课堂进度，或根据真实课堂情况起草家长反馈。
 
-**[下载安装包 v1.0.0](./tutor-assistant-v1.0.0.zip?raw=1)**　·　[查看技能说明](tutor-assistant/SKILL.md)　·　[备课流程](tutor-assistant/references/lesson.md)　·　[学情记录与反馈模板](tutor-assistant/references/records.md)
+**[下载安装包 v1.0.1](./tutor-assistant-v1.0.1.zip?raw=1)**　·　[查看技能说明](tutor-assistant/SKILL.md)　·　[备课流程](tutor-assistant/references/lesson.md)　·　[学情记录与反馈模板](tutor-assistant/references/records.md)　·　[MIT 许可证](LICENSE)
+
+**v1.0.1 更新**　安装包和通过 Codex 直接安装的技能都已附带 MIT 许可证。备课流程与 v1.0.0 相同，已安装的老师可以继续使用。分享时请用上方新版链接。
 
 ## 第一次使用
 
@@ -18,7 +20,7 @@
 
 ### 手动安装
 
-1. 点击上方的「下载安装包 v1.0.0」，解压后找到含有 `SKILL.md` 的 `tutor-assistant` 文件夹。
+1. 点击上方的「下载安装包 v1.0.1」，解压后找到含有 `SKILL.md` 的 `tutor-assistant` 文件夹。
 2. Windows 用户在文件资源管理器地址栏输入 `%USERPROFILE%\.codex\skills` 并回车。macOS 或 Linux 用户打开 `~/.codex/skills`。如果设置过自定义 `CODEX_HOME`，请用该目录下的 `skills` 文件夹。
 3. 将整个 `tutor-assistant` 文件夹复制进去。确认最终的路径以 `skills/tutor-assistant/SKILL.md` 结尾。遇到同名文件夹时先备份，避免覆盖自己的修改。
 4. 新开一个 Codex 对话，输入 `$tutor-assistant`。如果没有显示，重启 Codex 再试。
@@ -61,13 +63,19 @@ $tutor-assistant 只分析这两道虚构错题，不写档、不生成文件。
 - 技能可以配合已有的项目归档规则使用。专用整理脚本不包含在安装包内，没有该脚本也可指定本地交付目录。
 - 请勿将真实学生档案、照片、成绩、联系方式或课堂反馈上传至公开仓库或 Issues。使用前先去除无关的身份信息。
 
+## 许可证
+
+本项目的技能指令、参考文档、配置和检查脚本采用 [MIT 许可证](LICENSE)。版权所有 © 2026 Athan258。
+
+你可以使用、修改、分享和销售本技能，也可以用它备课并提供收费教学服务。复制或分发本技能的全部或实质性部分时，请保留原版权声明和许可声明。分享安装包时，保留其中的 `tutor-assistant/LICENSE` 文件即可。
+
 <details>
 <summary>安装包校验信息</summary>
 
-`tutor-assistant-v1.0.0.zip` 仅含 5 个技能文件。SHA-256 为
+`tutor-assistant-v1.0.1.zip` 包含 5 个技能文件和 1 份 MIT 许可证。SHA-256 为
 
 ```text
-969c645deda41627245d4536362caa6396c29e22e7f0b76f766a9aaec74bc233
+e89a8d8f5435106f7fb18cf2fe3c45f6877c1611350a24b610a51e5b66b8af9e
 ```
 
 </details>
